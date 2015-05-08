@@ -4,7 +4,7 @@ This is a hand-holding guide for people who aren’t familiar with running shell
 
 
 1. Download the .zip from the [repository](http://github.com/jeevn/intcyc). (There is a button on the right.)
-2. Move the _intcyc.py_ file to your **Home** user folder. (If you’re unsure where that is — on a Mac, you can jump from within the Finder to your Home folder by typing the chord ⌘⇧H.)
+2. Move the _intcyc.py_ file to your **Home** user folder. (If you’re unsure where that is — on a Mac, you can jump there from within the Finder with the chord ⌘⇧H.)
 3. Open the **Terminal**. It’s in /Applications/Utilities.
 4. In the Terminal window, type `python intcyc.py` and hit return.
 
