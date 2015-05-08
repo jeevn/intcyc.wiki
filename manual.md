@@ -1,4 +1,4 @@
-This is a hand-holding guide for people who aren't familiar with running shell scripts. If you are familiar with running shell scripts, there's nothing for you here.
+This is a hand-holding guide for people who aren’t familiar with running shell scripts. If you are familiar with running shell scripts, there's nothing for you here.
 
 ### installing/running
 
