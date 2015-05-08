@@ -12,7 +12,7 @@ The program will run and prompt you with instructions.
 
 ### using
 
-* Enter pitches as integers (the program will return note names, but you must enter numbers in the first instance.)
+* Enter pitches as integers separated by spaces (the program will return note names, but you must enter numbers in the first instance.)
 * C natural is 0 or any multiple of 12.
 * Incidentally, this makes it compatible with MIDI note values.
 * Octaves are relative, obvs.
