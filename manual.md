@@ -1,4 +1,4 @@
-# intcyc user guide
+# intcyc manual
 
 ## installing/running
 
