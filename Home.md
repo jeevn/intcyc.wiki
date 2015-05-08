@@ -1,4 +1,4 @@
-This is the wiki for **intcyc** wiki.
+This is the wiki for **intcyc**.
 
 **Read the hand-holding [[manual]]**
 
